@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sitio mínimo – sin estilos</title>
+</head>
+<body>
+  <header>
+    <h1>Mi sitio mínimo</h1>
+  </header>
+
+  <nav aria-label="Navegación principal">
+    <a href="#inicio">Inicio</a> |
+    <a href="#sobre-mi">Sobre mí</a> |
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <main id="inicio">
+    <section id="sobre-mi" aria-labelledby="t-sobre-mi">
+      <h2 id="t-sobre-mi">Sobre mí</h2>
+      <article>
+        <h3>Presentación</h3>
+        <p>Soy estudiante de Tecnologías Web. Este es un ejemplo sin CSS.</p>
+      </article>
+    </section>
+
+    <section id="contacto" aria-labelledby="t-contacto">
+      <h2 id="t-contacto">Contacto</h2>
+      <form>
+        <label for="email">Email</label><br />
+        <input id="email" name="email" type="email" placeholder="tucorreo@ejemplo.com" /><br />
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <small>&copy; 2025 Mi Sitio</small>
+  </footer>
+</body>
+</html>

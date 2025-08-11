@@ -1,0 +1,88 @@
+/* Reset mínimo para consistencia */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+
+/* Tipografía y colores base */
+:root {
+  --bg: #f6f7fb;
+  --fg: #222;
+  --primary: #2b6cb0;
+  --card-bg: #fff;
+  --border: #e5e7eb;
+}
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--fg);
+  background: var(--bg);
+  line-height: 1.5;
+}
+
+/* Contenedor y layout */
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* Cabecera y pie */
+header, footer {
+  background: #111827;
+  color: #fff;
+  border-bottom: 4px solid var(--primary);
+}
+footer { border-bottom: none; border-top: 4px solid var(--primary); }
+
+/* Menú de navegación */
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 16px;
+  padding: 0;
+  margin: 0;
+}
+.menu a {
+  text-decoration: none;
+  color: var(--primary);
+  padding: 8px 12px;            /* padding = parte del modelo de caja */
+  border: 1px solid transparent;
+  border-radius: 6px;           /* border */
+}
+.menu a:hover, .menu a:focus {
+  border-color: var(--primary);
+  outline: none;
+}
+
+/* Tarjetas para secciones (aplica box model completo) */
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);  /* border */
+  border-radius: 10px;
+  padding: 16px;                     /* padding */
+  margin: 16px 0;                    /* margin */
+  box-shadow: 0 2px 8px rgba(0,0,0,.05);
+}
+
+/* Formularios */
+.stack { display: grid; gap: 8px; max-width: 420px; }
+input[type="email"] {
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+button {
+  cursor: pointer;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 600;
+}
+button:hover { filter: brightness(1.05); }
+button:focus { outline: 2px solid var(--primary); outline-offset: 2px; }
+
+/* Accesibilidad mínima */
+a:focus-visible, input:focus-visible, button:focus-visible {
+  outline: 2px dashed var(--primary);
+  outline-offset: 2px;
+}

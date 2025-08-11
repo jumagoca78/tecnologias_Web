@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sitio mínimo – con estilos</title>
+  <link rel="stylesheet" href="04 styles.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>Mi sitio mínimo</h1>
+  </header>
+
+  <nav class="container" aria-label="Navegación principal">
+    <ul class="menu">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main id="inicio" class="container">
+    <section id="sobre-mi" aria-labelledby="t-sobre-mi" class="card">
+      <h2 id="t-sobre-mi">Sobre mí</h2>
+      <article>
+        <h3>Presentación</h3>
+        <p>Soy estudiante de Tecnologías Web. Este ejemplo usa CSS (selectores, propiedades y modelo de caja).</p>
+      </article>
+    </section>
+
+    <section id="contacto" aria-labelledby="t-contacto" class="card">
+      <h2 id="t-contacto">Contacto</h2>
+      <form class="stack">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="tucorreo@ejemplo.com" />
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="container">
+    <small>&copy; 2025 Mi Sitio</small>
+  </footer>
+</body>
+</html>
