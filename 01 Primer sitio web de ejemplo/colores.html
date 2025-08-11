@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Muestras de color – Variables CSS</title>
+<style>
+  :root {
+    --bg: #f6f7fb;
+    --fg: #222;
+    --primary: #2b6cb0;
+    --card-bg: #fff;
+    --border: #e5e7eb;
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: var(--bg);
+    color: var(--fg);
+  }
+
+  h1 {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+
+  .color-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+  }
+
+  .color-card {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+
+  .swatch {
+    height: 80px;
+  }
+
+  .info {
+    padding: 10px;
+  }
+
+  .hex {
+    font-weight: bold;
+  }
+
+  /* Asignar colores */
+  .bg      .swatch { background: var(--bg); }
+  .fg      .swatch { background: var(--fg); color: white; }
+  .primary .swatch { background: var(--primary); color: white; }
+  .card-bg .swatch { background: var(--card-bg); }
+  .border  .swatch { background: var(--border); }
+</style>
+</head>
+<body>
+
+<h1>Muestras de Color – Variables CSS</h1>
+
+<div class="color-grid">
+  <div class="color-card bg">
+    <div class="swatch"></div>
+    <div class="info">
+      <div class="hex">#f6f7fb</div>
+      <div>Gris muy claro con toque azulado (fondo general)</div>
+    </div>
+  </div>
+
+  <div class="color-card fg">
+    <div class="swatch"></div>
+    <div class="info">
+      <div class="hex">#222</div>
+      <div>Gris muy oscuro (texto principal)</div>
+    </div>
+  </div>
+
+  <div class="color-card primary">
+    <div class="swatch"></div>
+    <div class="info">
+      <div class="hex">#2b6cb0</div>
+      <div>Azul intenso (color primario)</div>
+    </div>
+  </div>
+
+  <div class="color-card card-bg">
+    <div class="swatch"></div>
+    <div class="info">
+      <div class="hex">#fff</div>
+      <div>Blanco puro (tarjetas/contenedores)</div>
+    </div>
+  </div>
+
+  <div class="color-card border">
+    <div class="swatch"></div>
+    <div class="info">
+      <div class="hex">#e5e7eb</div>
+      <div>Gris claro (bordes y divisores)</div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
